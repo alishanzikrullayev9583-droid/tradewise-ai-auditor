@@ -1,0 +1,4 @@
+
+pypdf
+openpyxl
+python-dateutil
